@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "darkclient",
+  "version": "${version}",
+  "name": "DarkClient",
+  "description": "Functional client HUD mod for Minecraft 26.3 Fabric.",
+  "authors": ["OlayaCol"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.olayacol.darkclient.DarkClientMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*"
+  }
+}
